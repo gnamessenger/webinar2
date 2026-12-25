@@ -42,7 +42,7 @@ fbq('track', 'PageView');
 document.addEventListener('click', function(e) {
   var el = e.target.closest('button, a');
   if (el && el.textContent && el.textContent.indexOf('1:1 진단') !== -1 && el.textContent.indexOf('신청') !== -1) {
-    fbq('track', 'Lead');
+    fbq('trackCustom', 'ConsultClick'); /* 11/23: 웨비나1 신청 Lead와 섞이지 않게 이름 바꿈 */
   }
 });
 </script>
