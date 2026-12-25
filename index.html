@@ -590,7 +590,7 @@ html body #col-uae4mHcCh0>.inner>#heading-vjdfw_vCNJ#heading-vjdfw_vCNJ,html bod
 <script>
 (function(){
   var WJ_STEP2_UNLOCK_SECONDS = 90; /* 2026-10-02 광고 피드백: 영상 시청과 상관없이 1분 30초 뒤 신청 버튼 오픈 */
-  var WJ_STEP2_FALLBACK_SECONDS = 0; /* 12/25 선택안: 1분 30초 잠금 없이 페이지 열자마자 버튼 보임 (되돌리기: 90) */
+  var WJ_STEP2_FALLBACK_SECONDS = 2; /* 12/25 선택안: 1분 30초 잠금 없이 열자마자(화면 그려진 뒤 2초) 버튼 보임 — 0이면 화면 그리기 전에 열려 버튼이 사라짐 (되돌리기: 90) */
   var wjEndAt2 = Date.now() + WJ_STEP2_FALLBACK_SECONDS * 1000;
   var wjUnlocked2 = false;
   function wjUnlock2(){
